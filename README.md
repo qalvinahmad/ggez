@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="assets/icon.png" alt="Cepatkanbayar icon" width="120" />
-  <h1>Cepatkanbayar</h1>
+  <img src="assets/icon.png" alt="ggez icon" width="120" />
+  <h1>ggez</h1>
   <p><b>Donation and support platform for streamers — creator pages, top-up store, community and a creator dashboard.</b></p>
   <p>
     <img src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black" alt="React 18" />
@@ -14,9 +14,9 @@
      <a href="https://drive.google.com/drive/folders/1eu6OfC7xIvlP7uLKK2hoqCo7wdeg0RYK">Showcase folder</a></p>
 </div>
 
-> 🇮🇩 **Ringkasan:** Cepatkanbayar adalah platform donasi dan dukungan untuk streamer. Penonton bisa berdonasi lewat halaman kreator, membeli top-up, dan bergabung di komunitas. Kreator mengelola saldo, fitur interaktif (main bareng, request, challenge, team battle), toko produk afiliasi, alert OBS, serta harga dan moderasi donasi dari satu dasbor. Pembayaran diverifikasi secara manual tanpa payment gateway.
+> 🇮🇩 **Ringkasan:** ggez adalah platform donasi dan dukungan untuk streamer. Penonton bisa berdonasi lewat halaman kreator, membeli top-up, dan bergabung di komunitas. Kreator mengelola saldo, fitur interaktif (main bareng, request, challenge, team battle), toko produk afiliasi, alert OBS, serta harga dan moderasi donasi dari satu dasbor. Pembayaran diverifikasi secara manual tanpa payment gateway.
 
-<p align="center"><img src="assets/promo.gif" alt="Cepatkanbayar promo" width="760" /></p>
+<p align="center"><img src="assets/promo.gif" alt="ggez promo" width="760" /></p>
 
 ## Preview
 
@@ -28,7 +28,7 @@
 ## About
 
 Streamers in Indonesia often juggle several tools for donations, alerts, top-ups and fan requests.
-Cepatkanbayar puts them in one place: viewers support a creator from a single page, and the creator
+ggez puts them in one place: viewers support a creator from a single page, and the creator
 sees donations, balance and interactive requests in one dashboard that also feeds the on-stream alerts.
 
 ## Features
